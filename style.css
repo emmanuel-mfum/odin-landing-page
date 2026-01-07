@@ -1,0 +1,62 @@
+.container {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.header{
+    background-color:#1f2937 ;
+    font-family: "Roboto", "Arial", sans-serif;
+    display: flex;
+    flex-direction: column;
+    padding:0 100px;
+    justify-content: space-between;
+    gap:50px;
+
+}
+
+.logo {
+    color: #f9faf8;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.navitems {
+    display: flex;
+    gap:20px;
+    color: #e5e7eb;
+    font-size: 18px;
+    list-style-type: none;
+}
+
+.welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+}
+
+.hero{
+   
+
+}
+
+.herotitle{
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+
+
+}
+
+.lake{
+    height:400px;
+    width:800px;
+}

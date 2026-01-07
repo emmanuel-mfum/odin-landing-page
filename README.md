@@ -1,0 +1,2 @@
+The project is to create an entire web page from a design provided. Do not worry about being pixel perfect ! Do not hesitate to use Google !
+Finally, feel free to substitute your own content into this design. The images have some meaningless dummy content, but if you want to make up a business and personalize this page, please feel free to do so! Insert actual images in the placeholders, and feel free to play with the colors and fonts a bit too.
