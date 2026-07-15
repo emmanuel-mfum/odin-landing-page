@@ -44,7 +44,10 @@
 }
 
 .hero{
-   
+   display: flex;
+   flex-direction: column;
+   height: 400px;
+   justify-content: center;
 
 }
 
@@ -56,7 +59,137 @@
 
 }
 
+.herotext{
+    font-size: 18px;
+    color:#F9FAF8
+}
+
+button{
+    background-color: #3882F6;
+    color:#F9FAF8;
+    height:30px;
+    width: 100px;
+    border-radius: 7px;
+    margin-top: 10px;
+
+}
+
+.welcomeImage{
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   height:230px;
+    
+}
+
 .lake{
-    height:400px;
+    height:230px;
     width:800px;
 }
+
+
+.information{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Roboto", "Arial", sans-serif;
+    margin-bottom: 120px;
+
+
+
+}
+.informationTitle{
+  color:#1f2937;
+  font-size: 36px;
+  font-weight: 900;
+  margin: 40px 0;
+}
+
+
+.informationList{
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.informationListItem{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}
+
+.informationListItem img{
+    max-width:200px;
+    height:auto;
+}
+
+.quoteArea{
+    display: flex;
+    background-color:#e5e7eb ;
+    font-family: "Roboto", "Arial", sans-serif;
+
+}
+
+blockquote{
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    padding:100px;
+    font-style: italic;
+
+    b{
+        font-weight: bold;
+        font-style: normal;
+    }
+}
+
+.cta{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:300px;
+    font-family: "Roboto", "Arial", sans-serif;
+
+}
+
+.callAction{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #3882F6 ;
+    color: #F9FAF8;
+    width: 70%;
+    height: fit-content;
+    padding: 20px;
+
+    button{
+        border: 2px solid #F9FAF8;
+    }
+}
+
+.now{
+    margin-bottom: 0;
+    font-weight: bold;
+    font-size: large;
+}
+
+
+p.signUp{
+    margin-top: 0;
+    font-size: small;
+}
+
+.footer{
+    font-family: "Roboto", "Arial", sans-serif;
+    display: flex;
+    justify-content: center;
+    background-color: #1f2937;
+    color: #F9FAF8;
+    padding: 20px;
+}
+
+
